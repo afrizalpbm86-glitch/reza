@@ -1,0 +1,140 @@
+<head>
+    <title>Road to BSSN 2027</title>
+    <style>
+   body {
+    background-image: url('ayu1.jpg');
+    background-size: contain;        /* Foto utuh */
+    background-repeat: no-repeat;
+    background-position: center;     /* Tengah sempurna */
+    background-attachment: fixed;
+    background-color: #0a0a2a;       /* Warna biru gelap biar aesthetic */
+    
+  
+    </style>
+</head>
+<body>
+    <div class="kotak-hitam">
+        <h1>Operasi Lupakan Ayu: GAGAL</h1>
+        <p>Hari ini gue berhasil bikin background Ayu.</p>
+        <p>Target 2027: Seragam BSSN. Motivasi: Liat foto ini tiap ngoding.</p>
+        <p>Status: Semangat 'compile' 9000%</p>
+        
+        <h2>Status Satpam Cyber</h2>
+        <p>Koneksi ke BSSN 2027: ESTABLISHED</p>
+        <p>Koneksi ke Galau: DITOLAK SERVER</p>
+    </div>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    
+ <style>
+       
+        
+
+
+        .kupu {
+            position: absolute;
+            font-size: 30px;
+            user-select: none;
+            pointer-events: none;
+            animation: kepak 0.2s infinite alternate;
+        }
+        
+        @keyframes kepak {
+            from { transform: scaleX(1); }
+            to { transform: scaleX(-1); } /* Biar kayak ngepak */
+        }
+        
+        .motivasi {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: gold;
+            font-family: 'Courier New';
+            font-size: 24px;
+            text-align: center;
+            text-shadow: 0 0 15px cyan;
+            z-index: 100;
+        }
+    </style>
+</head>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contoh audio sebagai background</title>
+</head>
+<body>
+  <audio hidden autoplay loop>
+    <source src="Ngoni.mp3" type="audio/mpeg">
+    Browsermu tidak mendukung tag audio
+  </audio>
+</body>
+</html>
+
+<body>
+    
+    <script>
+        const warna = ['#FF0080', '#FF8000', '#FFFF00', '#80FF00', '#00FF80', '#0080FF', '#8000FF'];
+        
+        function bikinKupu(x, y) {
+            const kupu = document.createElement('div');
+            kupu.className = 'kupu';
+            kupu.innerHTML = '🦋';
+            kupu.style.left = x + 'px';
+            kupu.style.top = y + 'px';
+            kupu.style.color = warna[Math.floor(Math.random() * warna.length)];
+            kupu.style.fontSize = Math.random() * 30 + 20 + 'px';
+            document.body.appendChild(kupu);
+            
+            // Animasi terbang random
+            let posX = x;
+            let posY = y;
+            let speedX = (Math.random() - 0.5) * 4;
+            let speedY = (Math.random() - 0.5) * 4;
+            
+            function gerak() {
+                posX += speedX;
+                posY += speedY;
+                
+                // Ganti warna tiap gerak
+                kupu.style.color = warna[Math.floor(Math.random() * warna.length)];
+                
+                // Balik arah kalo nabrak tembok
+                if(posX > window.innerWidth || posX < 0) speedX *= -1;
+                if(posY > window.innerHeight || posY < 0) speedY *= -1;
+                
+                kupu.style.left = posX + 'px';
+                kupu.style.top = posY + 'px';
+                
+                requestAnimationFrame(gerak);
+            }
+            gerak();
+        }
+        
+        // Bikin 10 kupu-kupu awal
+        for(let i = 0; i < 10; i++) {
+            bikinKupu(Math.random() * window.innerWidth, Math.random() * window.innerHeight);
+        }
+        
+        // Klik = nambah kupu-kupu
+        document.addEventListener('click', function(e) {
+            bikinKupu(e.clientX, e.clientY);
+        });
+    </script>
+</body>
+
+
+</html>
+
+
+
+
+
+
+
+
